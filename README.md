@@ -18,8 +18,7 @@ Currently exploring machine learning <br/>
 [![GitHub Streak](https://streak-stats.demolab.com?user=prasannashrestha011&theme=aura&hide_border=true&background=45%2C992CEB%2C0305158A)](https://git.io/streak-stats)
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=prasannashrestha011&theme=transparent&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=prasannashrestha011&theme=radical&no-frame=true&no-bg=true&margin-w=4)
+
 
 
 
