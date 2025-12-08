@@ -1,17 +1,19 @@
- 💫 About Me: <br/>
-self-taught programmer<br/>
-learning to be better <br/>
-Interested in backend development  <br/>
-Currently exploring machine learning <br/>
+                              💫 About Me
 
-<img
- width=305
- src="https://private-user-images.githubusercontent.com/74038190/371756373-fddcdbcd-5ea2-4416-9f59-ca7fd9394aca.gif?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NDE5NjUxODAsIm5iZiI6MTc0MTk2NDg4MCwicGF0aCI6Ii83NDAzODE5MC8zNzE3NTYzNzMtZmRkY2RiY2QtNWVhMi00NDE2LTlmNTktY2E3ZmQ5Mzk0YWNhLmdpZj9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTAzMTQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUwMzE0VDE1MDgwMFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPThkZWY0MjIxOTg3MTk3YjA4NGQ2YWQwZjRmZDc0ZGE3Y2FlOThlYzcwOThhYjliYjlhYjVlNDAwZjIxODllNGEmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.40CYZt3MwSvEi72VGIxiv_4at119EhXxu8sLVK4KkbA" />
+I’m a self-taught programmer passionate about building clean and interactive web applications. Over time, I’ve focused on improving my frontend and full-stack JavaScript skills, exploring **React**, **Next.js**, **Node.js**, and **Express**.
+
+Currently, I’m diving into AI integration with LangChain, building applications that leverage language models for intelligent automation and interactive tools. I enjoy experimenting with APIs, handling asynchronous data, and creating engaging user interfaces.
+
+I’m constantly learning and striving to become a better developer, with a strong interest in backend and AI-powered full-stack development.
+
+
+
+
 
 
 
 # 💻 Tech Stack:
-[![Skills](https://skillicons.dev/icons?i=next,react,express,nodejs,pytorch,typescript,python,go,js,postgresql)]()
+[![Skills](https://skillicons.dev/icons?i=next,react,express,nodejs,typescript,python,postgresql,firebase,tailwind)]()
 [![My Skills](https://skillicons.dev/icons?i=linux)](https://skillicons.dev)
 # 📊 GitHub Stats:
 
@@ -25,8 +27,6 @@ Currently exploring machine learning <br/>
 
 ---
 [![](https://visitcount.itsvg.in/api?id=prasannashrestha011&icon=10&color=1)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
 
 
