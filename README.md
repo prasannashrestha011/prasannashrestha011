@@ -19,16 +19,12 @@ I’m constantly learning and striving to become a better developer, with a stro
 [![My Skills](https://skillicons.dev/icons?i=linux)](https://skillicons.dev)
 # 📊 GitHub Stats:
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=prasannashrestha011&theme=aura&hide_border=true&background=45%2C992CEB%2C0305158A)](https://git.io/streak-stats)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=prasannashrestha011&theme=transparent&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
 
 
 
 
+[![GitHub Streak](https://github-readme-stats-fast.vercel.app/api/streak?username=prasannashrestha011&theme=dark&hide_border=true)](https://github.com/prasannashrestha011)
 
-
----
-[![](https://visitcount.itsvg.in/api?id=prasannashrestha011&icon=10&color=1)](https://visitcount.itsvg.in)
 
 
 
