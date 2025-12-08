@@ -1,4 +1,6 @@
-                              💫 About Me
+<p align='center'>
+💫 About Me
+</p>
 
 I’m a self-taught programmer passionate about building clean and interactive web applications. Over time, I’ve focused on improving my frontend and full-stack JavaScript skills, exploring **React**, **Next.js**, **Node.js**, and **Express**.
 
