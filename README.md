@@ -2,12 +2,7 @@
 💫 About Me
 </p>
 
-I’m a self-taught programmer passionate about building clean and interactive web applications. Over time, I’ve focused on improving my frontend and full-stack JavaScript skills, exploring **React**, **Next.js**, **Node.js**, and **Express**.
-
-Currently, I’m diving into AI integration with LangChain, building applications that leverage language models for intelligent automation and interactive tools. I enjoy experimenting with APIs, handling asynchronous data, and creating engaging user interfaces.
-
-I’m constantly learning and striving to become a better developer, with a strong interest in backend and AI-powered full-stack development.
-
+I'm a backend engineer passionate about building secure, scalable, and production-ready services. With hands-on experience in Go, I specialize in designing robust authentication systems, implementing role-based access control, and developing microservices architectures. I'm committed to writing clean, maintainable code and following best practices in backend engineering.
 
 
 
