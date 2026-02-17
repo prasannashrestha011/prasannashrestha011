@@ -9,10 +9,17 @@ I'm a backend engineer passionate about building secure, scalable, and productio
 
 
 
-# 💻 Tech Stack:
-[![Skills](https://skillicons.dev/icons?i=next,react,express,nodejs,typescript,python,postgresql,firebase,tailwind)]()
-[![My Skills](https://skillicons.dev/icons?i=linux)](https://skillicons.dev)
-# 📊 GitHub Stats:
+## Frontend
+[![Frontend Skills](https://skillicons.dev/icons?i=next,react,tailwind,typescript)]()
+
+## Backend
+[![Backend Skills](https://skillicons.dev/icons?i=nodejs,express,python)]()
+
+## Database
+[![Database Skills](https://skillicons.dev/icons?i=postgresql,firebase)]()
+
+## OS / Tools
+[![Tools](https://skillicons.dev/icons?i=linux)](https://skillicons.dev)
 
 
 
