@@ -13,13 +13,13 @@ I'm a backend engineer passionate about building secure, scalable, and productio
 [![Frontend Skills](https://skillicons.dev/icons?i=next,react,tailwind,typescript)]()
 
 ## Backend
-[![Backend Skills](https://skillicons.dev/icons?i=nodejs,express,python)]()
+[![Backend Skills](https://skillicons.dev/icons?i=go,fastapi)]()
 
 ## Database
 [![Database Skills](https://skillicons.dev/icons?i=postgresql,firebase)]()
 
 ## OS / Tools
-[![Tools](https://skillicons.dev/icons?i=linux)](https://skillicons.dev)
+[![Tools](https://skillicons.dev/icons?i=linux,postman,docker)](https://skillicons.dev)
 
 
 
@@ -38,4 +38,3 @@ I'm a backend engineer passionate about building secure, scalable, and productio
 
 
 ###
-
